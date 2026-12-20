@@ -1,0 +1,8 @@
+{
+  "scope": "源码行号表（.debug_line）查询器，按半开地址区间 [start_pc, end_pc) 定位源码文件 ID 与行号。",
+  "domain": "指令地址跨半开边界与未覆盖间隙共 24 组行号查询校验。",
+  "mutant": [
+    "        if pc >= t.starts[i] && pc < t.ends[i] {",
+    "        if pc >= t.starts[i] && pc <= t.ends[i] {"
+  ]
+}
