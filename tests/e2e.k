@@ -9,5 +9,7 @@ fn main() {
     let gap = binaryfmt_debugline::lookup_line(lt, 110); // exclusive end
     assert(!gap.ok && gap.rc == 2);
     assert(binaryfmt_debugline::debugline_diagnostic(gap.rc) == "no debug line entry covers PC");
+    let e1 = binaryfmt_debugline::lookup_line(lt, -1);
+    assert(!e1.ok && e1.rc == 1);
     print("E2E OK");
 }
