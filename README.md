@@ -1,6 +1,6 @@
 # k-binaryfmt-debugline
 
-K1171 · 源码行号表 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1171 · 源码行号表 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 源码行号表（.debug_line）查询器，按半开地址区间 [start_pc, end_pc) 定位源码文件 ID 与行号。
 
@@ -11,7 +11,7 @@ K1171 · 源码行号表 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import binaryfmt_debugline;`：
 
 ```sh
-k add kense-labs/k-binaryfmt-debugline --version "^0.1.0"
+k add kense-labs/k-binaryfmt-debugline --version "^0.1.1"
 k lock
 k audit
 ```
