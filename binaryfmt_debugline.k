@@ -1,7 +1,7 @@
 namespace binaryfmt_debugline;
 
 import std;
-import .internal.core;
+import .internal.binaryfmt_debugline_core;
 
 struct LineTable {
     count:  i64    = 2,
@@ -25,7 +25,7 @@ fn debugline_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn lookup_line(t: const LineTable&, pc: i64) -> LineMatch {
-    if !core::pc_valid(pc) {
+    if !binaryfmt_debugline_core::pc_valid(pc) {
         return LineMatch { ok: false, rc: 1, .. };
     }
     for i in 0..t.count {

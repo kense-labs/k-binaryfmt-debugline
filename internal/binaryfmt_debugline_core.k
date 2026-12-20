@@ -1,4 +1,4 @@
-namespace core;
+namespace binaryfmt_debugline_core;
 
 import std;
 

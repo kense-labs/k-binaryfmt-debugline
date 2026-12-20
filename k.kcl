@@ -1,6 +1,6 @@
 package {
     name = "binaryfmt_debugline"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K1171 K 源码行号表 (系统互操作 / 程序与对象文件)"
