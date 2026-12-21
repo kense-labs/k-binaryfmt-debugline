@@ -30,7 +30,7 @@ fn lookup_line(t: const LineTable&, pc: i64) -> LineMatch {
     }
     for i in 0..t.count {
         if pc >= t.starts[i] && pc < t.ends[i] {
-            return LineMatch { ok: true, rc: 0, file_id: t.files[i], line_no: t.lines[i] };
+            return LineMatch { ok: true, rc: 0, file_id: t.files[(i) & 7], line_no: t.lines[(i) & 7] };
         }
     }
     return LineMatch { ok: false, rc: 2, .. };
